@@ -32,7 +32,7 @@ On Vercel, import the repository. It detects Vite, so there is nothing to config
 | Email and WhatsApp | `site.config.js` |
 | Words | `index.html`, plus the lists at the top of each file in `src/sections/` |
 | Work on the wheel | `WORK` in `src/sections/work.js` and `public/img/w-<id>.webp` (1100 x 800) |
-| Services | `SVC` in `src/sections/spiral.js` and `public/img/p-<id>.webp` (420 x 540) |
+| Services | `SVC` in `src/sections/spiral.js` and `public/img/s-<id>.webp` (832 x 1092) |
 | Hero colours | `LOOKS` in `src/sections/hero.js` |
 | Editor effects | the shader in `src/sections/lab.js` |
 

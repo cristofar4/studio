@@ -46,6 +46,8 @@ The people in the pictures have not endorsed anything, and the "before" versions
 | `wool` | [1581044777550](https://images.unsplash.com/photo-1581044777550-4cfa60707c03) |
 | `wrap` | [1530785602389](https://images.unsplash.com/photo-1530785602389-07594beb8b73) |
 
+The cut-out sample in Services uses [1509631179647](https://images.unsplash.com/photo-1509631179647-0177331693ae).
+
 ## Type and code
 
 Archivo by Omnibus-Type (SIL Open Font License). GSAP, Lenis and three.js.
