@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Afters photo studio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Afters is a photo editing studio. You bring the before. Drag the frame, tear up the drafts, and try seven edits on your own photo.">
+<meta name="theme-color" content="#d5d6d5">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="./img/photographer.webp" fetchpriority="high">
+<link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+<a class="skip" href="#try">Skip to the editor</a>
+
+<header class="top" id="topbar">
+  <a class="top__logo" href="#top" aria-label="Afters, back to the top">AFTERS</a>
+  <a class="btn btn--sm" href="#send">Send a photo</a>
+</header>
+
+<nav class="dock" id="dock" aria-label="Sections"></nav>
+
+<main>
+<!-- 1. The page is the raw photo. The frame is the edit. -->
+<section class="hero" id="top" data-tone="dark">
+  <div class="hero__pin">
+    <div class="shot shot--raw">
+      <div class="word" aria-hidden="true"><i>B</i><i>E</i><i>F</i><i>O</i><i>R</i><i>E</i></div>
+      <img class="man" src="./img/photographer-raw.webp" alt="" width="1300" height="1529">
+    </div>
+    <div class="shot shot--done" id="done">
+      <div class="rings" aria-hidden="true"></div>
+      <div class="word"><h1 class="sr">Afters photo studio</h1><i aria-hidden="true">A</i><i aria-hidden="true">F</i><i aria-hidden="true">T</i><i aria-hidden="true">E</i><i aria-hidden="true">R</i><i aria-hidden="true">S</i></div>
+      <div class="chips" id="chips" aria-hidden="true"></div>
+      <img class="man" src="./img/photographer.webp" alt="A photographer in a navy beret and roll-neck, laughing, with a film camera in one hand" width="1300" height="1529">
+    </div>
+    <div class="burst" id="burst" aria-hidden="true"></div>
+    <svg class="quad" id="quad" aria-hidden="true"><polygon/></svg>
+    <div class="quad__move" id="move" aria-hidden="true"></div>
+    <div id="handles"></div>
+    <button class="man__cam" id="cam" type="button"><span>Press the flash</span></button>
+    <div class="hero__copy">
+      <p class="hero__say">You bring the before.</p>
+      <p>We cut, colour and rebuild photographs for people, products and posters. Drag the frame to see.</p>
+      <p class="row"><a class="btn" href="#send">Send a photo</a><a class="btn btn--line" href="#try">Edit one yourself</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- 2. She never moves. The world does. -->
+<section class="stage" id="edits" data-tone="dark">
+  <div class="stage__pin">
+    <div class="sc sc--raw"><img class="court" src="./img/court.webp" alt="" loading="lazy"></div>
+    <div class="sc sc--card">
+      <svg class="cardline" aria-hidden="true"><path class="a"/><path class="b"/></svg>
+      <div class="pip pip--a" aria-hidden="true"><b>Q</b><i></i></div><i class="gem gem--a" aria-hidden="true"></i>
+      <div class="pip pip--b" aria-hidden="true"><b>Q</b><i></i></div><i class="gem gem--b" aria-hidden="true"></i>
+    </div>
+    <div class="sc sc--grid"><div class="find" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg><span></span></div><div class="tiles"><i></i><i></i><i></i><i></i></div></div>
+    <div class="sc sc--tv"><div class="wall" id="wall"></div><div class="floor" aria-hidden="true">REPLAY</div></div>
+    <div class="sc sc--crowd" id="crowd"></div>
+    <div class="sc sc--sky"><img class="sky" src="./img/sky-dusk.webp" alt="" loading="lazy"><div class="higher" aria-hidden="true">HIGHER</div><img class="cl cl--1" src="./img/cloud-c.webp" alt="" loading="lazy"><img class="cl cl--2" src="./img/cloud-a.webp" alt="" loading="lazy"></div>
+    <div class="her">
+      <img class="her__shadow" src="./img/her-shadow.webp" alt="" loading="lazy">
+      <div class="her__march" aria-hidden="true"></div>
+      <img class="her__base" src="./img/her.webp" alt="A woman in a yellow tracksuit and white boots, hands at her collar. The same cut-out is used in every scene." loading="lazy" width="790" height="2220">
+      <img class="her__tv" src="./img/her-tv.webp" alt="" loading="lazy"><img class="her__dusk" src="./img/her-dusk.webp" alt="" loading="lazy">
+    </div>
+    <div class="front" aria-hidden="true"><img class="cl cl--3" src="./img/cloud-a.webp" alt="" loading="lazy"><img class="cl cl--4" src="./img/cloud-a.webp" alt="" loading="lazy"></div>
+    <div class="asks" id="asks"></div>
+    <div class="jump" id="jump" role="group" aria-label="Jump to an edit"></div>
+  </div>
+</section>
+
+<!-- 3. The wheel -->
+<section class="work" id="work" data-tone="light">
+  <div class="work__pin">
+    <h2 class="sr">Work</h2>
+    <div class="drum" id="drum"></div>
+    <div class="work__name" id="workname" aria-live="polite"><b></b><span></span></div>
+    <button class="hold" id="hold" type="button">Hold to see the before</button>
+  </div>
+</section>
+
+<!-- 4. The spiral -->
+<section class="prints" id="services" data-tone="dark">
+  <div class="prints__pin">
+    <canvas id="spiral" aria-hidden="true"></canvas>
+    <div class="prints__copy"><h2>What we do to&nbsp;photos</h2><ul id="svc"></ul></div>
+  </div>
+</section>
+
+<!-- 5. Tear up the drafts -->
+<section class="tear" id="drafts" data-tone="light">
+  <div class="tear__pin" id="tearpin">
+    <div class="sheet sheet--3"><picture><source media="(max-aspect-ratio:1/1)" srcset="./img/t-3m.webp"><img src="./img/t-3.webp" alt="Finished portrait: a woman facing the camera with rainbow paint across her eyes" loading="lazy"></picture><p>That’s<br>the one.</p></div>
+    <div class="sheet sheet--2" data-pic="t-2"><p>Second<br>draft.</p></div>
+    <div class="sheet sheet--1" data-pic="t-1"><p>First<br>draft.</p></div>
+    <span class="tear__hint">Drag sideways to tear</span>
+  </div>
+</section>
+
+<!-- 6. Try it on your own photo -->
+<section class="lab" id="try" data-tone="dark">
+  <div class="lab__in">
+    <div class="lab__view" id="drop">
+      <canvas id="lab" width="1000" height="1250" role="img" aria-label="Your photo with the chosen edit"></canvas>
+      <button class="lab__cmp" id="cmp" type="button">Hold for the before</button>
+    </div>
+    <div class="lab__side">
+      <h2>Your photo. Our tricks.</h2>
+      <p>Open a door to change the edit. Your photo stays on this device: nothing is uploaded.</p>
+      <div class="doors" id="doors" role="radiogroup" aria-label="Edits"></div>
+      <label class="range" for="amt"><span>Strength</span><input id="amt" type="range" min="0" max="100" value="100"></label>
+      <div class="row">
+        <label class="btn" for="file">Use my photo<input id="file" type="file" accept="image/*"></label>
+        <button class="btn btn--line" id="swap" type="button">Try another sample</button>
+        <button class="btn btn--line" id="save" type="button">Download</button>
+      </div>
+      <p class="lab__msg" id="labmsg" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- 7. The brief -->
+<section class="brief" id="send" data-tone="dark">
+  <img class="brief__head" src="./img/profile.webp" alt="A man in a black beanie and round glasses, in profile, thinking" loading="lazy" width="1200" height="1570">
+  <h2>What’s on your mind?</h2>
+  <form class="desk" id="brief">
+    <fieldset class="card card--what"><legend>It’s a photo of</legend><div class="modes" id="what"></div></fieldset>
+    <fieldset class="card card--cal"><legend id="month">Needed by</legend><div class="cal" id="cal"></div></fieldset>
+    <fieldset class="card card--do"><legend>Do this to it</legend><div class="apps" id="do"></div></fieldset>
+    <div class="card card--send"><p id="sum" aria-live="polite"></p><label class="sr" for="note">Anything else?</label><textarea id="note" rows="2" placeholder="Anything else? Lose the lamp post, keep the freckles."></textarea><div class="row"><button class="btn" id="copy" type="submit">Copy my brief</button><a class="btn btn--line" id="mail" href="mailto:">Open in email</a><a class="btn btn--line" id="wa" hidden target="_blank" rel="noopener">WhatsApp</a></div></div>
+  </form>
+</section>
+</main>
+
+<footer class="foot" data-tone="dark">
+  <div class="orbit" id="orbit" aria-hidden="true"></div>
+  <div class="word" aria-hidden="true"><i>A</i><i>F</i><i>T</i><i>E</i><i>R</i><i>S</i></div>
+  <img class="foot__man" src="./img/beanie.webp" alt="" loading="lazy" width="835" height="1790">
+  <div class="foot__line"><p>Afters is a demo studio. Photographs are from Unsplash and were cut out and graded for this page. The people in them have not endorsed it.</p><a href="#top">Back to the before</a></div>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
